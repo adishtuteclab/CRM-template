@@ -1,0 +1,10 @@
+name: config
+description: GitHub issue template chooser config
+blank_issues_enabled: true
+contact_links:
+  - name: Questions & Discussions
+    url: https://github.com/adishtuteclab/CRM-template/discussions
+    about: Ask questions, share ideas, and show what you built
+  - name: Security Report
+    url: https://github.com/adishtuteclab/CRM-template/security/advisories/new
+    about: Report a security vulnerability privately
